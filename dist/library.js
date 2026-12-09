@@ -11,3 +11,5 @@ export function getBookInfo(book) {
 export function countReadBooks(books) {
     return books.filter((book) => book.isRead).length;
 }
+
+
