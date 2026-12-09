@@ -41,3 +41,5 @@ books[0] = markAsRead(books[0]);
 books[2] = markAsRead(books[2]);
 books.forEach(book => console.log(getBookInfo(book)));
 console.log(`Прочитано книг: ${countReadBooks(books)}`);
+
+
